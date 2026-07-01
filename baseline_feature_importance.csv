@@ -1,0 +1,15 @@
+feature,importance
+log_osrm_time,0.3256121
+log_osrm_dist,0.30220735
+osrm_distance,0.24217618
+osrm_time,0.066296615
+actual_distance_to_destination,0.021151591
+n_scans,0.015139612
+route_type_enc,0.009318134
+source_center_enc,0.00579963
+destination_center_enc,0.003972965
+hour,0.002716322
+time_of_day_enc,0.002618168
+dayofweek,0.0016194254
+is_weekend,0.0013718737
+month,0.0

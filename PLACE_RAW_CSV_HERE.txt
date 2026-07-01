@@ -1,0 +1,4 @@
+Place the raw competition file `delivery_data_CAC.csv` in this folder to re-run the
+full pipeline from scratch. It was omitted from the ZIP to keep the package small
+(~55 MB). All processed/derived CSVs are already included, so the notebooks and
+reports work without it; only re-running data_processing.py / run_models.py needs it.
